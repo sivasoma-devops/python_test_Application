@@ -1,0 +1,96 @@
+[
+  {
+    "question": "Which directory contains user home directories?",
+    "options": ["/usr", "/bin", "/home", "/etc"],
+    "answer": "/home",
+    "explanation": "/home contains all user home directories in Linux."
+  },
+  {
+    "question": "What is the root directory in Linux?",
+    "options": ["/root", "/", "/bin", "/boot"],
+    "answer": "/",
+    "explanation": "The root directory '/' is the top-most level of the Linux filesystem hierarchy."
+  },
+  {
+    "question": "Where are configuration files usually stored?",
+    "options": ["/usr", "/bin", "/etc", "/opt"],
+    "answer": "/etc",
+    "explanation": "/etc holds configuration files for system and applications."
+  },
+  {
+    "question": "Which directory stores system log files?",
+    "options": ["/etc", "/var/log", "/usr/logs", "/tmp/log"],
+    "answer": "/var/log",
+    "explanation": "System and application logs are stored in /var/log."
+  },
+  {
+    "question": "Which directory contains essential command binaries used by all users?",
+    "options": ["/sbin", "/usr/bin", "/bin", "/lib"],
+    "answer": "/bin",
+    "explanation": "/bin contains essential command binaries available to all users."
+  },
+  {
+    "question": "Which directory holds system administration binaries?",
+    "options": ["/sbin", "/usr/bin", "/var/sbin", "/opt/sbin"],
+    "answer": "/sbin",
+    "explanation": "/sbin holds essential binaries used by system administrators."
+  },
+  {
+    "question": "Where are device files located in Linux?",
+    "options": ["/dev", "/bin", "/media", "/opt"],
+    "answer": "/dev",
+    "explanation": "/dev contains device files representing hardware devices."
+  },
+  {
+    "question": "Which directory holds temporary files that may be cleared after reboot?",
+    "options": ["/tmp", "/var/tmp", "/usr/tmp", "/cache"],
+    "answer": "/tmp",
+    "explanation": "/tmp is used for storing temporary files and is often cleared on reboot."
+  },
+  {
+    "question": "Which directory stores variable data like logs and mail spools?",
+    "options": ["/etc", "/opt", "/usr", "/var"],
+    "answer": "/var",
+    "explanation": "/var contains files that change during normal system operation, such as logs, spools, and caches."
+  },
+  {
+    "question": "Where are user-installed software and optional applications stored?",
+    "options": ["/opt", "/usr/local", "/etc", "/mnt"],
+    "answer": "/opt",
+    "explanation": "/opt is used to store add-on application software packages."
+  },
+  {
+    "question": "Which directory contains libraries essential for binaries in /bin and /sbin?",
+    "options": ["/lib", "/usr/lib", "/etc/lib", "/bin/lib"],
+    "answer": "/lib",
+    "explanation": "/lib stores shared libraries needed by the essential binaries."
+  },
+  {
+    "question": "Which directory represents a mount point for removable media like USB drives?",
+    "options": ["/media", "/mnt", "/run/media", "/usb"],
+    "answer": "/media",
+    "explanation": "/media is typically used for automatically mounted removable devices."
+  },
+  {
+    "question": "What is the purpose of the /boot directory?",
+    "options": ["/boot contains kernel and bootloader files", "/boot stores backup data", "/boot holds system binaries", "/boot is for user home directories"],
+    "answer": "/boot contains kernel and bootloader files",
+    "explanation": "/boot contains all files needed for booting the operating system, including the kernel and bootloader."
+  },
+  {
+    "question": "What does /proc represent in Linux?",
+    "options": ["/proc contains device drivers", "/proc is a virtual filesystem providing process and system information", "/proc stores kernel modules", "/proc holds user data"],
+    "answer": "/proc is a virtual filesystem providing process and system information",
+    "explanation": "/proc is a pseudo-filesystem providing an interface to kernel data structures."
+  },
+  {
+    "question": "Which directory contains information about currently mounted file systems?",
+    "options": ["/proc/mounts", "/mnt/mounts", "/var/mounts", "/etc/mounts"],
+    "answer": "/proc/mounts",
+    "explanation": "/proc/mounts lists all the currently mounted file systems."
+  },
+  {
+    "question": "Where are user binaries and applications typically installed?",
+    "options": ["/usr/bin", "/bin", "/sbin", "/usr/local/bin"],
+    "answer": "/u
+
